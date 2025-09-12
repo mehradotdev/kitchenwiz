@@ -11,7 +11,6 @@ const eslintConfig = [
   {
     ignores: ['node_modules/**', '.next/**', 'out/**', 'build/**', 'next-env.d.ts'],
     rules: {
-      indent: ['error', 2],
       'prettier/prettier': [
         'warn',
         {
