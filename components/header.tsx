@@ -7,10 +7,10 @@ import React from 'react';
 import { cn } from '@/lib/utils';
 
 const menuItems = [
-  { name: 'Features', href: '#link' },
-  { name: 'Solution', href: '#link' },
-  { name: 'Pricing', href: '#link' },
-  { name: 'About', href: '#link' },
+  { name: 'ALREADY', href: '#link' },
+  { name: 'BACKUP', href: '#link' },
+  { name: 'About Us', href: '#link' },
+  { name: 'Contact Us', href: '#link' },
 ];
 
 export const HeroHeader = () => {
@@ -56,7 +56,7 @@ export const HeroHeader = () => {
                   <li key={index}>
                     <Link
                       href={item.href}
-                      className="text-muted-foreground hover:text-accent-foreground block duration-150"
+                      className="text-foreground hover:text-accent-foreground block duration-150"
                     >
                       <span>{item.name}</span>
                     </Link>
@@ -72,7 +72,7 @@ export const HeroHeader = () => {
                     <li key={index}>
                       <Link
                         href={item.href}
-                        className="text-muted-foreground hover:text-accent-foreground block duration-150"
+                        className="text-foreground hover:text-accent-foreground block duration-150"
                       >
                         <span>{item.name}</span>
                       </Link>
