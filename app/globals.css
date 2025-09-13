@@ -4,6 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --bg-image-hero-pattern: url('/kitchenwiz-bg.jpg');
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-figtree);
@@ -78,7 +79,7 @@
   --popover-foreground: oklch(0.2408 0.0119 145.1933);
   --primary: oklch(0.5309 0.1112 146.9309);
   --primary-foreground: oklch(0.9819 0.0181 155.8263);
-  --secondary: oklch(0.8970 0.1960 126.6650);
+  --secondary: oklch(0.8520 0.1990 91.9360);
   --secondary-foreground: oklch(0.2857 0.0639 53.8133);
   --muted: oklch(0.9683 0.0069 247.8956);
   --muted-foreground: oklch(0.5540 0.0460 257.4170);
@@ -133,7 +134,7 @@
   --popover-foreground: oklch(0.9819 0.0181 155.8263);
   --primary: oklch(0.8003 0.1821 151.7110);
   --primary-foreground: oklch(0.2664 0.0628 152.9343);
-  --secondary: oklch(0.8970 0.1960 126.6650);
+  --secondary: oklch(0.8520 0.1990 91.9360);
   --secondary-foreground: oklch(0.2857 0.0639 53.8133);
   --muted: oklch(0.3225 0.0177 145.1503);
   --muted-foreground: oklch(0.7118 0.0129 286.0665);
@@ -187,4 +188,8 @@
     @apply bg-background text-foreground;
     letter-spacing: var(--tracking-normal);
   }
+}
+
+@utility bg-hero-pattern {
+  background-image: var(--bg-image-hero-pattern);
 }

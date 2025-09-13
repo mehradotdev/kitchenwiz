@@ -3,29 +3,20 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 export default function Testimonials() {
   return (
-    <section className="py-16 md:py-32">
+    <section className="py-8 lg:py-16 bg-hero-pattern bg-cover">
       <div className="mx-auto max-w-6xl space-y-8 px-6 md:space-y-16">
-        <div className="relative z-10 mx-auto max-w-xl space-y-6 text-center md:space-y-12">
+        <div className="relative z-10 mx-auto max-w-xl space-y-6 text-center md:space-y-8">
           <h2 className="text-4xl font-medium lg:text-5xl">
             Don't Just Take Our Word For It
           </h2>
-          <p>
+          <p className="text-lg font-medium">
             With hundreds of delicious, stress-free meals served every month, here’s what
             our customers have to say.
           </p>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4 lg:grid-rows-2">
-          <Card className="grid grid-rows-[auto_1fr] gap-8 sm:col-span-2 sm:p-6 lg:row-span-2 self-center">
-            {/* <CardHeader>
-              <img
-                className="h-6 w-fit dark:invert"
-                src="https://html.tailus.io/blocks/customers/nike.svg"
-                alt="Nike Logo"
-                height="24"
-                width="auto"
-              />
-            </CardHeader> */}
+          <Card className="grid grid-rows-[auto_1fr] gap-8 sm:col-span-2 sm:p-6 lg:row-span-2 self-center hover:bg-card/80">
             <CardContent>
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
                 <p className="text-xl font-medium">
@@ -61,7 +52,7 @@ export default function Testimonials() {
               </blockquote>
             </CardContent>
           </Card>
-          <Card className="md:col-span-2">
+          <Card className="md:col-span-2 hover:bg-card/80">
             <CardContent className="h-full pt-6">
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
                 <p className="text-xl font-medium">
@@ -91,7 +82,7 @@ export default function Testimonials() {
               </blockquote>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="hover:bg-card/80">
             <CardContent className="h-full pt-6">
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
                 <p>
@@ -121,7 +112,7 @@ export default function Testimonials() {
               </blockquote>
             </CardContent>
           </Card>
-          <Card className="card variant-mixed">
+          <Card className="card variant-mixed hover:bg-card/80">
             <CardContent className="h-full pt-6">
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
                 <p>

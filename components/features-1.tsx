@@ -5,7 +5,7 @@ import { ReactNode } from 'react';
 export default function Features() {
   return (
     <section className="bg-zinc-50 dark:bg-transparent">
-      <div className="@container mx-auto max-w-6xl px-6 mb-4">
+      <div className="@container mx-auto max-w-6xl px-6 mb-8 lg:mb-16">
         {/* <div className="text-center">
           <h2 className="text-balance text-4xl font-semibold lg:text-5xl">
             Built to cover your needs
