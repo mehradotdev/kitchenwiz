@@ -31,7 +31,7 @@ export const HeroHeader = () => {
           className={cn(
             'mx-auto mt-2 max-w-6xl px-6 transition-all duration-300 lg:px-12',
             isScrolled &&
-              'bg-background/50 max-w-4xl rounded-2xl border backdrop-blur-lg lg:px-5',
+              'bg-background/50 max-w-4xl rounded-2xl border backdrop-blur-lg lg:px-5 mt-5 sm:mt-2',
           )}
         >
           <div className="relative flex flex-wrap items-center justify-between gap-6 py-3 lg:gap-0 lg:py-4">
@@ -41,7 +41,7 @@ export const HeroHeader = () => {
                 <Image
                   src="/kitchenwiz-logo_ondark.png"
                   alt="KitchenWiz logo"
-                  className="w-full h-12 object-contain"
+                  className="w-full h-7 sm:h-12 object-contain"
                   width={476}
                   height={107}
                 />

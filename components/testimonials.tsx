@@ -1,15 +1,16 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { cn } from '@/lib/utils';
 
 export default function Testimonials() {
   return (
-    <section className="py-8 lg:py-16 bg-hero-pattern bg-cover">
+    <section className="py-8 lg:py-16 bg-gradient-to-b from-blue-50 to-[hsl(35,41%,63%)]">
       <div className="mx-auto max-w-6xl space-y-8 px-6 md:space-y-16">
         <div className="relative z-10 mx-auto max-w-xl space-y-6 text-center md:space-y-8">
-          <h2 className="text-4xl font-medium lg:text-5xl">
+          <h2 className={cn('font-medium text-3xl sm:text-5xl')}>
             Don't Just Take Our Word For It
           </h2>
-          <p className="text-lg font-medium">
+          <p className="max-sm:text-base text-lg">
             With hundreds of delicious, stress-free meals served every month, here’s what
             our customers have to say.
           </p>
@@ -19,7 +20,7 @@ export default function Testimonials() {
           <Card className="grid grid-rows-[auto_1fr] gap-8 sm:col-span-2 sm:p-6 lg:row-span-2 self-center hover:bg-card/80">
             <CardContent>
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
-                <p className="text-xl font-medium">
+                <p className="max-sm:text-base text-xl sm:font-medium">
                   <cite>
                     "After long days at work, deciding what to cook was our biggest chore.
                     KitchenWiz solved that completely. We use the ALREADY subscription for
@@ -33,8 +34,8 @@ export default function Testimonials() {
                 <div className="grid grid-cols-[auto_1fr] items-center gap-3">
                   <Avatar className="size-12">
                     <AvatarImage
-                      src="https://tailus.io/images/reviews/shekinah.webp"
-                      alt="Shekinah Tshiokufila"
+                      src="https://randomuser.me/api/portraits/women/2.jpg"
+                      alt="Anna Kendricks"
                       height="400"
                       width="400"
                       loading="lazy"
@@ -55,7 +56,7 @@ export default function Testimonials() {
           <Card className="md:col-span-2 hover:bg-card/80">
             <CardContent className="h-full pt-6">
               <blockquote className="grid h-full grid-rows-[1fr_auto] gap-6">
-                <p className="text-xl font-medium">
+                <p className="max-sm:text-base text-xl sm:font-medium">
                   <cite>
                     "KitchenWiz has been a lifesaver. I can get a healthy, delicious
                     dinner on the table that the whole family loves, even on the most
@@ -66,7 +67,7 @@ export default function Testimonials() {
                 <div className="grid grid-cols-[auto_1fr] items-center gap-3">
                   <Avatar className="size-12">
                     <AvatarImage
-                      src="https://tailus.io/images/reviews/jonathan.webp"
+                      src="https://randomuser.me/api/portraits/men/1.jpg"
                       alt="Jonathan Yombo"
                       height="400"
                       width="400"
@@ -96,8 +97,8 @@ export default function Testimonials() {
                 <div className="grid items-center gap-3 [grid-template-columns:auto_1fr]">
                   <Avatar className="size-12">
                     <AvatarImage
-                      src="https://tailus.io/images/reviews/yucel.webp"
-                      alt="Yucel Faruksahan"
+                      src="https://randomuser.me/api/portraits/women/3.jpg"
+                      alt="Sofia Edström"
                       height="400"
                       width="400"
                       loading="lazy"
@@ -126,8 +127,8 @@ export default function Testimonials() {
                 <div className="grid grid-cols-[auto_1fr] gap-3">
                   <Avatar className="size-12">
                     <AvatarImage
-                      src="https://tailus.io/images/reviews/rodrigo.webp"
-                      alt="Rodrigo Aguilar"
+                      src="https://randomuser.me/api/portraits/men/5.jpg"
+                      alt="Mikael Bergendorff"
                       height="400"
                       width="400"
                       loading="lazy"
