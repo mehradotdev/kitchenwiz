@@ -1,7 +1,7 @@
-import HeroSection from '@/components/hero-section';
-import Testimonials from '@/components/testimonials';
-import ContentSection from '@/components/content-4';
-import Features from '@/components/features-1';
+import HeroSection from '@/components/sections/hero-section';
+import Testimonials from '@/components/sections/testimonials';
+import ProductLines from '@/components/sections/ProductLines';
+import Features from '@/components/sections/features-1';
 
 export default function Home() {
   return (
@@ -9,7 +9,7 @@ export default function Home() {
       <HeroSection />
       <Features className="flex sm:hidden" />
       <Testimonials />
-      <ContentSection />
+      <ProductLines />
     </div>
   );
 }

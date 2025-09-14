@@ -3,12 +3,12 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { TextEffect } from '@/components/ui/text-effect';
 import { AnimatedGroup } from '@/components/ui/animated-group';
-import { HeroHeader } from './header';
+import { HeroHeader } from '../layout/header';
 import { Variants } from 'motion';
 import { cn } from '@/lib/utils';
 import { Highlighter } from '@/components/magicui/highlighter';
 import { Typewriter } from '@/components/ui/typewriter';
-import Features from '@/components/features-1';
+import Features from '@/components/sections/features-1';
 
 const transitionVariants: { item: Variants } = {
   item: {
