@@ -44,7 +44,7 @@ export default function Testimonials() {
                   </Avatar>
 
                   <div>
-                    <span className="text-sm font-medium">Anna Kendricks</span>
+                    <cite className="text-sm font-medium">Anna Kendricks</cite>
                     <span className="text-muted-foreground block text-sm">
                       Gothenburg
                     </span>
@@ -136,7 +136,7 @@ export default function Testimonials() {
                     <AvatarFallback>MB</AvatarFallback>
                   </Avatar>
                   <div>
-                    <p className="text-sm font-medium">Mikael Bergendorff</p>
+                    <cite className="text-sm font-medium">Mikael Bergendorff</cite>
                     <span className="text-muted-foreground block text-sm">
                       Gothenburg
                     </span>
